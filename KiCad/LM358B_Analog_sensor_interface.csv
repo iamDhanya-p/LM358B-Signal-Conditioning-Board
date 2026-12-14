@@ -1,0 +1,9 @@
+Reference,Qty,Value,Footprint
+C1,1,100nF,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C2,1,1uF,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C3,1,10uF,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+"J1,J2,J3",3,Conn_01x02_Pin,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+"R1,R2",2,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R3,1,90k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+"TP1,TP2,TP3,TP4,TP5",5,TestPoint,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm
+U1,1,LM358,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
